@@ -1,0 +1,28 @@
+{
+  "integrantes": [
+    {
+      "nombre": "Diego Salas",
+      "cargo_es": "Presidente",
+      "cargo_en": "President",
+      "foto": "assets/fotos/img-0070.jpg"
+    },
+    {
+      "nombre": "Sofía Carvajal",
+      "cargo_es": "Integrante",
+      "cargo_en": "Member",
+      "foto": "assets/fotos/sofia-c.jpg"
+    },
+    {
+      "nombre": "Sofía Trigo",
+      "cargo_es": "Integrante",
+      "cargo_en": "Member",
+      "foto": "assets/fotos/sofia-t.jpg"
+    },
+    {
+      "nombre": "Florencia Dabed",
+      "cargo_es": "Integrante",
+      "cargo_en": "Member",
+      "foto": "assets/fotos/florencia.jpg"
+    }
+  ]
+}

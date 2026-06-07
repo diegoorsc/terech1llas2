@@ -1,0 +1,139 @@
+# ============================================================
+# Decap CMS — Terechillas del Choapa
+# Autenticación: Netlify Identity + Git Gateway
+# Colecciones editables: noticias · equipo · patrocinadores
+# El resto del sitio (propuesta, fundamentos, etc.) es FIJO.
+# ============================================================
+
+backend:
+  name: git-gateway
+  branch: main          # rama de producción en GitHub
+
+# Subida de imágenes (para fotos de noticias)
+media_folder: "assets/uploads"         # ruta en el repo (dentro de site/)
+public_folder: "/assets/uploads"       # ruta pública en el sitio
+
+# Idioma del panel
+locale: "es"
+
+# ── COLECCIONES ──────────────────────────────────────────────
+collections:
+
+  # ── 1. NOTICIAS / NOVEDADES ────────────────────────────────
+  # Crear, editar y borrar entradas. Cada campo tiene versión ES y EN.
+  - name: "noticias"
+    label: "Noticias / Novedades"
+    label_singular: "Noticia"
+    description: "Publica noticias y novedades del equipo. Cada noticia tiene texto en español e inglés."
+    files:
+      - name: "lista_noticias"
+        label: "Lista de noticias"
+        file: "_data/noticias.json"
+        description: "Agrega, edita o elimina noticias. El orden en el sitio es del más nuevo al más antiguo."
+        fields:
+          - name: "noticias"
+            label: "Noticias"
+            label_singular: "Noticia"
+            widget: list
+            summary: "{{fields.titulo_es}} — {{fields.fecha}}"
+            fields:
+              - name: titulo_es
+                label: "Título (Español)"
+                widget: string
+                hint: "Título de la noticia en español."
+
+              - name: titulo_en
+                label: "Title (English)"
+                widget: string
+                hint: "News title in English."
+
+              - name: fecha
+                label: "Fecha / Date"
+                widget: datetime
+                date_format: "YYYY-MM-DD"
+                time_format: false
+                hint: "Fecha de publicación."
+
+              - name: cuerpo_es
+                label: "Contenido (Español)"
+                widget: text
+                hint: "Texto completo de la noticia en español."
+
+              - name: cuerpo_en
+                label: "Content (English)"
+                widget: text
+                hint: "Full news text in English."
+
+              - name: imagen
+                label: "Imagen (opcional)"
+                widget: image
+                required: false
+                hint: "Foto o imagen para la noticia. Formatos: JPG, PNG, WebP."
+                media_library:
+                  config:
+                    multiple: false
+
+  # ── 2. EQUIPO ──────────────────────────────────────────────
+  # Editar nombres y cargos de los integrantes.
+  - name: "datos_sitio"
+    label: "Datos del Sitio"
+    description: "Edita la información del equipo y los patrocinadores."
+    files:
+
+      - name: "equipo"
+        label: "Equipo"
+        file: "_data/equipo.json"
+        description: "Nombres, cargos y fotos de los integrantes. Puedes cambiar los cargos en español e inglés."
+        fields:
+          - name: integrantes
+            label: "Integrantes"
+            label_singular: "Integrante"
+            widget: list
+            summary: "{{fields.nombre}} — {{fields.cargo_es}}"
+            fields:
+              - name: nombre
+                label: "Nombre completo"
+                widget: string
+
+              - name: cargo_es
+                label: "Cargo (Español)"
+                widget: string
+                hint: 'Ej: "Presidente", "Integrante"'
+
+              - name: cargo_en
+                label: "Role (English)"
+                widget: string
+                hint: 'E.g.: "President", "Member"'
+
+              - name: foto
+                label: "Foto"
+                widget: image
+                required: false
+                hint: "Foto del integrante. Sube una foto cuadrada o 4:3 para mejor resultado."
+
+      # ── 3. PATROCINADORES ──────────────────────────────────
+      # Solo nombres y cargos. Sin cartas ni documentos.
+      - name: "patrocinadores"
+        label: "Patrocinadores"
+        file: "_data/patrocinadores.json"
+        description: "Lista de patrocinadores. Solo nombre y cargo oficial — NO incluir correos, teléfonos ni RUT."
+        fields:
+          - name: lista
+            label: "Lista de patrocinadores"
+            label_singular: "Patrocinador"
+            widget: list
+            summary: "{{fields.nombre}} — {{fields.cargo_es}}"
+            fields:
+              - name: nombre
+                label: "Nombre"
+                widget: string
+
+              - name: cargo_es
+                label: "Cargo (Español)"
+                widget: string
+                hint: 'Ej: "Senador, Circunscripción 3, Región de Antofagasta"'
+
+              - name: cargo_en
+                label: "Position (English)"
+                widget: string
+                hint: 'E.g.: "Senator, Constituency 3, Antofagasta Region"'

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noticias — Terechillas del Choapa</title>
+  <meta name="description" content="Novedades y avances de la Iniciativa Juvenil de Ley y el equipo Terechillas del Choapa en el Torneo Delibera.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo-terechillas.svg">
+  <link rel="stylesheet" href="css/main.css">
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Ir al contenido principal</a>
+
+  <nav class="nav nav--solid" id="main-nav" aria-label="Navegación principal">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__brand" aria-label="Inicio">
+        <img src="assets/logo-terechillas.svg" alt="" class="nav__logo" width="44" height="44" aria-hidden="true">
+        <span class="nav__name">Terechillas<br>del Choapa</span>
+      </a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav__menu" id="nav-menu">
+        <a href="index.html"          class="nav__link" data-i18n="nav.inicio">Inicio</a>
+        <a href="propuesta.html"      class="nav__link" data-i18n="nav.propuesta">La Propuesta</a>
+        <a href="fundamentos.html"    class="nav__link" data-i18n="nav.fundamentos">Fundamentos</a>
+        <a href="resumen.html"        class="nav__link" data-i18n="nav.resumen">Resumen Ejecutivo</a>
+        <a href="patrocinadores.html" class="nav__link" data-i18n="nav.patrocinadores">Patrocinadores</a>
+        <a href="equipo.html"         class="nav__link" data-i18n="nav.equipo">Equipo</a>
+        <a href="noticias.html"       class="nav__link" data-i18n="nav.noticias">Noticias</a>
+        <div class="nav__lang">
+          <button class="lang-btn active" data-lang="es" aria-label="Español" aria-pressed="true">ES</button>
+          <span class="lang-divider" aria-hidden="true">|</span>
+          <button class="lang-btn" data-lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <header class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n="noticias.eyebrow">Actualidad</p>
+        <h1 data-i18n="noticias.titulo">Noticias y Novedades</h1>
+        <p class="lead" style="margin-top:var(--sp-4);" data-i18n="noticias.subtitulo">
+          Sigue el avance de nuestra propuesta y las actividades del equipo.
+        </p>
+      </div>
+    </header>
+
+    <!-- ══════ GRID NOTICIAS ══════ -->
+    <section class="section" aria-labelledby="noticias-lista">
+      <div class="container">
+        <h2 id="noticias-lista" class="visually-hidden" data-i18n="noticias.titulo">Noticias</h2>
+        <!-- Cargado dinámicamente desde _data/noticias.json -->
+        <div id="news-grid" aria-live="polite" aria-busy="true"></div>
+      </div>
+    </section>
+
+    <!-- ══════ INFO PANEL ADMIN ══════ -->
+    <section class="section section--alt">
+      <div class="container text-center">
+        <div style="max-width:560px;margin-inline:auto;" class="fade-up">
+          <p class="eyebrow">
+            <span class="lang-block active" data-lang="es">¿Eres del equipo?</span>
+            <span class="lang-block" data-lang="en">Are you on the team?</span>
+          </p>
+          <h2 style="margin-top:var(--sp-3);">
+            <span class="lang-block active" data-lang="es">Publica noticias desde el panel</span>
+            <span class="lang-block" data-lang="en">Publish news from the panel</span>
+          </h2>
+          <p style="color:var(--grafito-medio);margin-top:var(--sp-4);">
+            <span class="lang-block active" data-lang="es">Inicia sesión en el panel de administración para agregar, editar o eliminar noticias. Puedes hacerlo desde tu iPhone o cualquier dispositivo.</span>
+            <span class="lang-block" data-lang="en">Log in to the administration panel to add, edit or delete news. You can do it from your iPhone or any device.</span>
+          </p>
+          <div style="margin-top:var(--sp-8);">
+            <a href="/admin/" class="btn btn--primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:1.1em;height:1.1em;">
+                <path d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h7a3 3 0 013 3v1" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="lang-block active" data-lang="es">Ir al panel</span>
+              <span class="lang-block" data-lang="en">Go to panel</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__main">
+        <div class="footer__brand">
+          <img src="assets/logo-terechillas.svg" alt="Terechillas del Choapa" class="footer__logo" width="60" height="60">
+          <p class="footer__tagline" data-i18n="footer.tagline">Voces jóvenes, futuro para todos</p>
+          <p>Colegio Santa Teresa · Illapel, Región de Coquimbo</p>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer.nav_title">Páginas</h4>
+          <nav class="footer__links" aria-label="Pie de página">
+            <a href="propuesta.html"      data-i18n="nav.propuesta">La Propuesta</a>
+            <a href="fundamentos.html"    data-i18n="nav.fundamentos">Fundamentos</a>
+            <a href="resumen.html"        data-i18n="nav.resumen">Resumen Ejecutivo</a>
+            <a href="patrocinadores.html" data-i18n="nav.patrocinadores">Patrocinadores</a>
+            <a href="equipo.html"         data-i18n="nav.equipo">Equipo</a>
+            <a href="noticias.html"       data-i18n="nav.noticias">Noticias</a>
+          </nav>
+        </div>
+        <div class="footer__col">
+          <h4>Organizado por</h4>
+          <div class="footer__partner" style="margin-top:var(--sp-3);">
+            <img src="assets/logo-colegio.svg" alt="Colegio Santa Teresa" class="footer__logo-colegio" width="44" height="44">
+            <p><span data-i18n="footer.colegio">Colegio Santa Teresa</span><br><small data-i18n="footer.colegio_sub">Illapel, Región de Coquimbo</small></p>
+          </div>
+          <p style="margin-top:var(--sp-5);font-size:var(--text-sm);color:rgba(255,255,255,.55);" data-i18n="footer.delibera">Torneo Delibera XV · 2026</p>
+          <p style="font-size:var(--text-sm);color:rgba(255,255,255,.55);" data-i18n="footer.bcn">Biblioteca del Congreso Nacional</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p data-i18n="footer.creditos">© 2026 Terechillas del Choapa · Torneo Delibera XV</p>
+        <a href="/admin/">Panel</a>
+      </div>
+    </div>
+  </footer>
+
+  <style>.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}</style>
+  <script src="js/main.js"></script>
+</body>
+</html>

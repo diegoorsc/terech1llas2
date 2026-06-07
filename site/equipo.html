@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Equipo — Terechillas del Choapa</title>
+  <meta name="description" content="Conoce al equipo Terechillas del Choapa del Colegio Santa Teresa de Illapel.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo-terechillas.svg">
+  <link rel="stylesheet" href="css/main.css">
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Ir al contenido principal</a>
+
+  <nav class="nav" id="main-nav" aria-label="Navegación principal">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__brand" aria-label="Inicio">
+        <img src="assets/logo-terechillas.svg" alt="" class="nav__logo" width="44" height="44" aria-hidden="true">
+        <span class="nav__name">Terechillas<br>del Choapa</span>
+      </a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav__menu" id="nav-menu">
+        <a href="index.html"          class="nav__link" data-i18n="nav.inicio">Inicio</a>
+        <a href="propuesta.html"      class="nav__link" data-i18n="nav.propuesta">La Propuesta</a>
+        <a href="fundamentos.html"    class="nav__link" data-i18n="nav.fundamentos">Fundamentos</a>
+        <a href="resumen.html"        class="nav__link" data-i18n="nav.resumen">Resumen Ejecutivo</a>
+        <a href="patrocinadores.html" class="nav__link" data-i18n="nav.patrocinadores">Patrocinadores</a>
+        <a href="equipo.html"         class="nav__link" data-i18n="nav.equipo">Equipo</a>
+        <a href="noticias.html"       class="nav__link" data-i18n="nav.noticias">Noticias</a>
+        <div class="nav__lang">
+          <button class="lang-btn active" data-lang="es" aria-label="Español" aria-pressed="true">ES</button>
+          <span class="lang-divider" aria-hidden="true">|</span>
+          <button class="lang-btn" data-lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ══════ HERO DEL EQUIPO ══════ -->
+    <header class="team-hero" style="padding-top:calc(var(--nav-height) + var(--sp-16));">
+      <div class="container">
+        <p class="eyebrow" style="color:var(--crema-oscuro);margin-bottom:var(--sp-3);" data-i18n="equipo.eyebrow">Quiénes somos</p>
+        <h1 data-i18n="equipo.titulo">Las Terechillas del Choapa</h1>
+        <p class="lead" style="margin-top:var(--sp-4);margin-inline:auto;" data-i18n="equipo.subtitulo">
+          Estudiantes del Colegio Santa Teresa de Illapel que creen que las nuevas generaciones tienen derecho a participar en la construcción de su futuro.
+        </p>
+        <!-- Lema del equipo (del documento visual) -->
+        <div style="margin-top:var(--sp-8);display:inline-block;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:var(--radio-full);padding:var(--sp-3) var(--sp-6);">
+          <p style="font-family:var(--fuente-titulo);font-size:var(--text-sm);font-weight:700;color:var(--crema);letter-spacing:.05em;">
+            "Pequeños en tamaño, grandes en impacto"
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <!-- ══════ INTEGRANTES INDIVIDUALES ══════ -->
+    <section class="section" aria-labelledby="integrantes-titulo">
+      <div class="container">
+        <div class="section__header fade-up">
+          <p class="eyebrow">
+            <span class="lang-block active" data-lang="es">El equipo</span>
+            <span class="lang-block" data-lang="en">The team</span>
+          </p>
+          <h2 id="integrantes-titulo">
+            <span class="lang-block active" data-lang="es">Integrantes</span>
+            <span class="lang-block" data-lang="en">Members</span>
+          </h2>
+        </div>
+        <!-- Cargado dinámicamente desde _data/equipo.json -->
+        <div id="team-cards" class="team-grid" aria-live="polite" aria-busy="true"></div>
+      </div>
+    </section>
+
+    <!-- ══════ FOTO GRUPAL + FRASES ══════ -->
+    <section class="group-photo-section" aria-labelledby="grupo-titulo">
+      <div class="container">
+        <h2 id="grupo-titulo" class="visually-hidden">
+          <span class="lang-block active" data-lang="es">Foto grupal y espíritu del equipo</span>
+          <span class="lang-block" data-lang="en">Group photo and team spirit</span>
+        </h2>
+        <div class="group-photo-wrap">
+          <img src="assets/fotos/grupo-1.jpg"
+               alt="Las Terechillas del Choapa — Sofía Carvajal, Florencia Dabed y Diego Salas"
+               class="group-photo fade-in">
+          <div class="group-quote fade-up">
+            <blockquote data-i18n="equipo.grupo_quote">
+              "Las transformaciones más grandes comienzan con las voces que normalmente nadie escucha."
+            </blockquote>
+            <cite data-i18n="equipo.grupo_cite">— Terechillas del Choapa</cite>
+            <p style="font-size:var(--text-sm);color:var(--grafito-medio);margin-top:var(--sp-4);">
+              <span class="lang-block active" data-lang="es">No son políticos. No son autoridades. No son expertos. Son estudiantes que aman su provincia y creen que las nuevas generaciones tienen derecho a participar en la construcción de su futuro.</span>
+              <span class="lang-block" data-lang="en">They are not politicians. Not authorities. Not experts. They are students who love their province and believe that new generations have the right to participate in building their future.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════ SEGUNDA FOTO GRUPAL ══════ -->
+    <section class="section" aria-labelledby="grupo2-titulo">
+      <div class="container">
+        <div class="group-photo-wrap" style="grid-template-columns:1fr 1fr;gap:var(--sp-12);">
+          <div class="group-quote fade-up" style="order:1;">
+            <p class="eyebrow" style="margin-bottom:var(--sp-4);">
+              <span class="lang-block active" data-lang="es">Nuestra identidad</span>
+              <span class="lang-block" data-lang="en">Our identity</span>
+            </p>
+            <h2 id="grupo2-titulo" style="font-size:clamp(var(--text-xl),3vw,var(--text-2xl));">
+              <span class="lang-block active" data-lang="es">Voces jóvenes, futuro para todos</span>
+              <span class="lang-block" data-lang="en">Young voices, future for all</span>
+            </h2>
+            <div class="divider"></div>
+            <p style="font-size:var(--text-sm);color:var(--grafito-medio);line-height:1.9;">
+              <span class="lang-block active" data-lang="es">"Las Terechillas del Choapa nacen de la convicción de que las grandes transformaciones no dependen únicamente de quienes hoy toman decisiones, sino también de quienes vivirán sus consecuencias mañana."</span>
+              <span class="lang-block" data-lang="en">"Terechillas del Choapa was born from the conviction that great transformations do not depend solely on those who make decisions today, but also on those who will live with their consequences tomorrow."</span>
+            </p>
+            <p style="font-size:var(--text-sm);color:var(--grafito-medio);line-height:1.9;margin-top:var(--sp-4);">
+              <span class="lang-block active" data-lang="es">"Porque el futuro del Choapa también tiene voz joven."</span>
+              <span class="lang-block" data-lang="en">"Because the future of the Choapa also has a young voice."</span>
+            </p>
+            <div style="margin-top:var(--sp-6);">
+              <div style="display:flex;align-items:center;gap:var(--sp-3);">
+                <img src="assets/logo-terechillas.svg" alt="Logo Terechillas del Choapa" width="48" height="48">
+                <div>
+                  <p style="font-family:var(--fuente-titulo);font-weight:700;font-size:var(--text-sm);">Terechillas del Choapa</p>
+                  <p style="font-size:var(--text-xs);color:var(--grafito-claro);">Colegio Santa Teresa · Illapel · Delibera XV 2026</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <img src="assets/fotos/grupo-2.jpg"
+               alt="Las Terechillas del Choapa — Florencia Dabed, Sofía Trigo y Diego Salas"
+               class="group-photo fade-in"
+               style="order:2;">
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════ COLEGIO ══════ -->
+    <section class="section section--alt" aria-labelledby="colegio-titulo">
+      <div class="container text-center">
+        <div class="section__header fade-up">
+          <p class="eyebrow">
+            <span class="lang-block active" data-lang="es">Nuestra institución</span>
+            <span class="lang-block" data-lang="en">Our institution</span>
+          </p>
+          <h2 id="colegio-titulo">
+            <span class="lang-block active" data-lang="es">Colegio Santa Teresa de Illapel</span>
+            <span class="lang-block" data-lang="en">Santa Teresa School, Illapel</span>
+          </h2>
+          <div class="divider divider--center"></div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;gap:var(--sp-6);" class="fade-up">
+          <img src="assets/logo-colegio.svg" alt="Logo Colegio Santa Teresa de Illapel" style="width:120px;height:120px;object-fit:contain;">
+          <p style="max-width:50ch;color:var(--grafito-medio);font-size:var(--text-md);">
+            <span class="lang-block active" data-lang="es">Compañía de Santa Teresa de Jesús · Illapel, Provincia del Choapa, Región de Coquimbo, Chile</span>
+            <span class="lang-block" data-lang="en">Company of Saint Teresa of Jesus · Illapel, Choapa Province, Coquimbo Region, Chile</span>
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:var(--sp-3);justify-content:center;">
+            <span class="tag tag--verde">Torneo Delibera XV · 2026</span>
+            <span class="tag tag--azul">Biblioteca del Congreso Nacional</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__main">
+        <div class="footer__brand">
+          <img src="assets/logo-terechillas.svg" alt="Terechillas del Choapa" class="footer__logo" width="60" height="60">
+          <p class="footer__tagline" data-i18n="footer.tagline">Voces jóvenes, futuro para todos</p>
+          <p>Colegio Santa Teresa · Illapel, Región de Coquimbo</p>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer.nav_title">Páginas</h4>
+          <nav class="footer__links" aria-label="Pie de página">
+            <a href="propuesta.html"      data-i18n="nav.propuesta">La Propuesta</a>
+            <a href="fundamentos.html"    data-i18n="nav.fundamentos">Fundamentos</a>
+            <a href="resumen.html"        data-i18n="nav.resumen">Resumen Ejecutivo</a>
+            <a href="patrocinadores.html" data-i18n="nav.patrocinadores">Patrocinadores</a>
+            <a href="equipo.html"         data-i18n="nav.equipo">Equipo</a>
+            <a href="noticias.html"       data-i18n="nav.noticias">Noticias</a>
+          </nav>
+        </div>
+        <div class="footer__col">
+          <h4>Organizado por</h4>
+          <div class="footer__partner" style="margin-top:var(--sp-3);">
+            <img src="assets/logo-colegio.svg" alt="Colegio Santa Teresa" class="footer__logo-colegio" width="44" height="44">
+            <p><span data-i18n="footer.colegio">Colegio Santa Teresa</span><br><small data-i18n="footer.colegio_sub">Illapel, Región de Coquimbo</small></p>
+          </div>
+          <p style="margin-top:var(--sp-5);font-size:var(--text-sm);color:rgba(255,255,255,.55);" data-i18n="footer.delibera">Torneo Delibera XV · 2026</p>
+          <p style="font-size:var(--text-sm);color:rgba(255,255,255,.55);" data-i18n="footer.bcn">Biblioteca del Congreso Nacional</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p data-i18n="footer.creditos">© 2026 Terechillas del Choapa · Torneo Delibera XV</p>
+        <a href="/admin/">Panel</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Clase de accesibilidad (no en CSS global para no confundir) -->
+  <style>.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}</style>
+  <script src="js/main.js"></script>
+</body>
+</html>

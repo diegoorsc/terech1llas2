@@ -1,0 +1,24 @@
+{
+  "lista": [
+    {
+      "nombre": "Pedro Araya Guerrero",
+      "cargo_es": "Senador, Circunscripción 3, Región de Antofagasta",
+      "cargo_en": "Senator, Constituency 3, Antofagasta Region"
+    },
+    {
+      "nombre": "Paulina Vodanovic Rojas",
+      "cargo_es": "Senadora, Región del Maule",
+      "cargo_en": "Senator, Maule Region"
+    },
+    {
+      "nombre": "Marco Antonio Sulantay",
+      "cargo_es": "Diputado, Distrito 5, Región de Coquimbo",
+      "cargo_en": "Representative, District 5, Coquimbo Region"
+    },
+    {
+      "nombre": "Irene Nathalie Castillo Rojas",
+      "cargo_es": "Diputada, Distrito 5, Región de Coquimbo",
+      "cargo_en": "Representative, District 5, Coquimbo Region"
+    }
+  ]
+}
